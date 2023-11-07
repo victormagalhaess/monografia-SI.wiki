@@ -23,4 +23,4 @@ We invite you to explore, contribute, and benefit from the knowledge shared with
 
 Join us in this endeavor, and let's collectively contribute to the growth of the Go programming community!
 
-[Get Started](link-to-get-started-page) | [Contribute](link-to-contribute-page)
+[Get Started](link-to-get-started-page) | [Contribute](https://github.com/victormagalhaess/monografia-SI/wiki/Contribution-Guidelines)
