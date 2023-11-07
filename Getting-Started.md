@@ -33,4 +33,4 @@ You can discuss items, share feedback, and connect with the autors and others by
 
 Now that you know how to get started, let's work together!
 
-[Start Exploring](link-to-start-exploring) | [Contribution Guidelines](https://github.com/victormagalhaess/monografia-SI/wiki/Contribution-Guidelines)
+[Start Exploring](https://github.com/victormagalhaess/monografia-SI/wiki/Start-Exploring) | [Contribution Guidelines](https://github.com/victormagalhaess/monografia-SI/wiki/Contribution-Guidelines)
