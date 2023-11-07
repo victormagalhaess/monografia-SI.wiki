@@ -1,6 +1,6 @@
 # Contribution Guidelines
 
-Welcome to the Static Analysis Tools for Go Wiki contribution guidelines. We appreciate your interest in contributing to our collaborative platform. To ensure a positive and productive experience for all contributors, please review and follow these guidelines before making contributions.
+Welcome to the Wiki contribution guidelines. We appreciate your interest in contributing to our collaborative platform. To ensure a positive and productive experience for all contributors, please review and follow these guidelines before making contributions.
 
 ## Table of Contents
 
