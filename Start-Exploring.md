@@ -29,9 +29,9 @@ Navigate through pages that present detailed outputs of the measures of each too
 
 In addition to the featured categories, the Static Analysis Tools for Go Wiki offers a humble range of articles, reviews, and recommendations related to Go static analysis.
 
-**[Additional Resources](link-to-additional-resources)**
+**[Additional Resources](https://github.com/victormagalhaess/monografia-SI/wiki/Additional-Resources)**
 
 Now that you know where to start, take your time to explore, learn, and contribute to our growing knowledge repository. We invite you to be an active member of our community and help us make this wiki a valuable resource for the Go programming community.
 
 
-[Explore Taxonomy Trees](https://github.com/victormagalhaess/monografia-SI/wiki/Taxonomy-Trees) | [Get Started with Custom Measures](https://github.com/victormagalhaess/monografia-SI/wiki/Custom-Measures) | [Compare Static Analysis Tools](https://github.com/victormagalhaess/monografia-SI/wiki/Comparing-Tools)
+[Explore Taxonomy Trees](https://github.com/victormagalhaess/monografia-SI/wiki/Taxonomy-Trees) | [Get Started with Custom Measures](https://github.com/victormagalhaess/monografia-SI/wiki/Custom-Measures) | [Compare Static Analysis Tools](https://github.com/victormagalhaess/monografia-SI/wiki/Comparing-Tools) | [Additional Resources](https://github.com/victormagalhaess/monografia-SI/wiki/Additional-Resources)
