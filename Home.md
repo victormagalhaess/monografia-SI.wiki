@@ -2,7 +2,7 @@
 
 ## Objective
 
-The objective of this Wiki is, beyond being a Monograph on Information Systems II is to contribute to the existing literature by providing a comprehensive framework for comparing static analysis tools for the Go programming language, but also a hub for gathering and constructing colective knowledge on the subject that hopefully will serve as a valuable resource for the Go community.
+The objective of this Wiki is, beyond being a Monograph on Information Systems II, to contribute to the existing literature by providing a comprehensive framework for comparing static analysis tools for the Go programming language, and also to be a hub for gathering and constructing colective knowledge on the subject that hopefully will serve as a valuable resource for the Go community.
 
 ### Background
 
