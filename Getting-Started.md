@@ -1,6 +1,6 @@
-# Getting Started with the Static Analysis Tools for Go Wiki
+# Getting Started
 
-Welcome to the Static Analysis Tools for Go Wiki, hosted on GitHub! This page will guide you through the steps to explore the wiki and contribute valuable information.
+Welcome! This page will guide you through the steps to explore the wiki and contribute valuable information.
 
 ## Table of Contents
 
