@@ -23,7 +23,7 @@ Found a nice tool that we haven't measured? Found a cool difference in performan
 
 Navigate through pages that present detailed outputs of the measures of each tool, use this information to understand and compare how each tool performs!
 
-**[Compare Static Analysis Tools](link-to-tool-comparisons)**
+**[Compare Static Analysis Tools](https://github.com/victormagalhaess/monografia-SI/wiki/Comparing-Tools)**
 
 ## Additional Resources
 
@@ -34,4 +34,4 @@ In addition to the featured categories, the Static Analysis Tools for Go Wiki of
 Now that you know where to start, take your time to explore, learn, and contribute to our growing knowledge repository. We invite you to be an active member of our community and help us make this wiki a valuable resource for the Go programming community.
 
 
-[Explore Taxonomy Trees](https://github.com/victormagalhaess/monografia-SI/wiki/Taxonomy-Trees) | [Get Started with Custom Measures](https://github.com/victormagalhaess/monografia-SI/wiki/Custom-Measures) | [Compare Static Analysis Tools](link-to-tool-comparisons)
+[Explore Taxonomy Trees](https://github.com/victormagalhaess/monografia-SI/wiki/Taxonomy-Trees) | [Get Started with Custom Measures](https://github.com/victormagalhaess/monografia-SI/wiki/Custom-Measures) | [Compare Static Analysis Tools](https://github.com/victormagalhaess/monografia-SI/wiki/Comparing-Tools)
