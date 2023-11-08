@@ -8,7 +8,7 @@ The crude results of the original measurements are available [here](https://gith
 
 Here is a detailed comparison of the static analysis tools, the quantitative values of starts and forks change constantly, so they may be outdated. We're thinking in a way of automating this task. Feel free to edit the table to include your own measures on a new column. If you're unable to find if a tool matches some Criteria, fill the column with a `-` (dash).
 
-| Criteria                   | Chronos | gokart | goreporter | govulncheck | prealloc | revive | Staticcheck |
+| Criteria                   | [Chronos](https://github.com/amit-davidson/Chronos) | gokart | goreporter | govulncheck | prealloc | revive | Staticcheck |
 | -------------------------- | ------- | ------ | ---------- | ------------ | -------- | ------ | ----------- |
 | Race conditions            | Yes     | No     | No         | No           | No       | Yes    | Yes         |
 | Coding Style              | No      | No     | Yes        | No           | No       | Yes    | Yes         |
