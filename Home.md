@@ -16,11 +16,13 @@ This wiki is intended to be a collaborative space where researchers, developers,
 
 - Detailed descriptions of various static analysis tools for Go.
 - Comparative analyses and evaluations of these tools.
-- In depth free-of-hassle ways of testing static analysis tools for go.
-- Taxonomic tress and templates for constructing your own visual aid tool for comparing static analysis tools.
+- In-depth free-of-hassle ways of testing static analysis tools for go.
+- Taxonomic trees and templates for constructing your own visual aid tool for comparing static analysis tools.
 
-We invite you to explore, contribute, and benefit from the knowledge shared within this collaborative wiki. Together, we can make informed choices when it comes to static analysis tools for Go.
+We invite you to explore, contribute, and benefit from the knowledge shared within this collaborative wiki. Together, we can make informed choices regarding static analysis tools for Go.
+
+If you want to dive deep into the comparisons ASAP, check the [Comparing Tools](https://github.com/victormagalhaess/monografia-SI/wiki/Comparing-Tools) page!
 
 Join us in this endeavor, and let's collectively contribute to the growth of the Go programming community!
 
-[Get Started](https://github.com/victormagalhaess/monografia-SI/wiki/Getting-Started) | [Contribute](https://github.com/victormagalhaess/monografia-SI/wiki/Contribution-Guidelines)
+[Get Started](https://github.com/victormagalhaess/monografia-SI/wiki/Getting-Started) | [Contribute](https://github.com/victormagalhaess/monografia-SI/wiki/Contribution-Guidelines) | [Comparing Tools](https://github.com/victormagalhaess/monografia-SI/wiki/Comparing-Tools)
